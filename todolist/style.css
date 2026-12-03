@@ -1,0 +1,18 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: skyblue;
+}
+
+input,
+button {
+  padding: 8px;
+}
+
+button {
+  cursor: pointer;
+}
+
+li {
+  margin: 8px 0;
+  cursor: pointer;
+}
